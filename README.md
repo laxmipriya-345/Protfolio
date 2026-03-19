@@ -87,7 +87,7 @@ http://localhost:5173/
 
 ## 📸 Screenshots
 
-*Add your project screenshots here*
+
 
 ---
 
